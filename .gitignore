@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Arquivos compilados / cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Resultados gerados pelo script (NUNCA versionar)
+resultados/
+
+# Arquivos temporários de notebooks
+.ipynb_checkpoints/
+
+# Logs e arquivos temporários em geral
+*.log
+*.tmp
+
+# Config local (se um dia você criar uma versão com dados reais)
+config_anonimizacao.local.json
+
+# IDEs / editor
+.vscode/
+.idea/
+*.code-workspace

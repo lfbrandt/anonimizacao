@@ -1,0 +1,7 @@
+python-docx
+docx2pdf
+reportlab
+numpy
+matplotlib
+scikit-learn
+pandas
